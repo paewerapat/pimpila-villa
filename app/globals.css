@@ -2,26 +2,121 @@
 @tailwind components;
 @tailwind utilities;
 
+/* ─── Font variables ───────────────────────────────────────── */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-body:    'Sarabun', sans-serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+/* ─── Base ─────────────────────────────────────────────────── */
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  color: var(--foreground);
-  background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-body);
+  font-weight: 300;
+  background-color: #1a2e1a;
+  color: #f5f0e8;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
-@layer utilities {
-  .text-balance {
-    text-wrap: balance;
-  }
+/* ─── Reveal on scroll ─────────────────────────────────────── */
+.reveal {
+  opacity: 0;
+  transform: translateY(32px);
+  transition: opacity 0.9s ease, transform 0.9s ease;
+}
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+.reveal-delay-1 { transition-delay: 0.15s; }
+.reveal-delay-2 { transition-delay: 0.3s;  }
+.reveal-delay-3 { transition-delay: 0.45s; }
+.reveal-delay-4 { transition-delay: 0.6s;  }
+
+/* ─── Section divider ──────────────────────────────────────── */
+.divider-gold {
+  width: 60px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, #c9a96e, transparent);
+  margin: 1.25rem auto 1.5rem;
+}
+
+/* ─── Sticky nav backdrop ──────────────────────────────────── */
+.nav-scrolled {
+  background: rgba(10, 20, 10, 0.96);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  box-shadow: 0 1px 0 rgba(201, 169, 110, 0.25);
+}
+
+/* ─── Price badge ──────────────────────────────────────────── */
+.price-badge {
+  font-family: var(--font-display);
+  font-size: clamp(3.5rem, 8vw, 7rem);
+  line-height: 1;
+  font-weight: 300;
+  letter-spacing: -0.02em;
+  color: #c9a96e;
+  text-shadow: 0 2px 24px rgba(201, 169, 110, 0.25);
+}
+
+/* ─── Gallery hover zoom ───────────────────────────────────── */
+.gallery-item {
+  overflow: hidden;
+}
+.gallery-item img,
+.gallery-item .img-placeholder {
+  transition: transform 0.7s ease;
+}
+.gallery-item:hover img,
+.gallery-item:hover .img-placeholder {
+  transform: scale(1.06);
+}
+
+/* ─── Plot card ────────────────────────────────────────────── */
+.plot-card {
+  border: 1px solid rgba(201, 169, 110, 0.25);
+  transition: border-color 0.3s, box-shadow 0.3s, transform 0.3s;
+}
+.plot-card:hover {
+  border-color: rgba(201, 169, 110, 0.7);
+  box-shadow: 0 8px 32px rgba(201, 169, 110, 0.08);
+  transform: translateY(-2px);
+}
+
+/* ─── Scrollbar ────────────────────────────────────────────── */
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: #0f1c0f; }
+::-webkit-scrollbar-thumb { background: #c9a96e; border-radius: 2px; }
+
+/* ─── Selection ────────────────────────────────────────────── */
+::selection {
+  background: rgba(201, 169, 110, 0.3);
+  color: #f5f0e8;
+}
+
+/* ─── Utility: copper underline link ──────────────────────── */
+.link-copper {
+  position: relative;
+  color: #c9a96e;
+}
+.link-copper::after {
+  content: '';
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: #c9a96e;
+  transform: scaleX(0);
+  transition: transform 0.3s ease;
+  transform-origin: left;
+}
+.link-copper:hover::after {
+  transform: scaleX(1);
 }

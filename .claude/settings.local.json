@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:claude.ai)",
+      "WebFetch(domain:www.suanluang.co.th)",
+      "Bash(cp \"LINE_ALBUM_2025.11.05 PERSPECTIVE FINAL_260129_14.jpg\" \"hero.jpg\")",
+      "Bash(cp \"LINE_ALBUM_2025.11.05 PERSPECTIVE FINAL_260129_25.jpg\" \"aerial.jpg\")",
+      "Bash(cp \"LINE_ALBUM_2025.11.05 PERSPECTIVE FINAL_260129_21.jpg\" \"exterior-1.jpg\")",
+      "Bash(cp \"LINE_ALBUM_2025.11.05 PERSPECTIVE FINAL_260129_36.jpg\" \"exterior-2.jpg\")",
+      "Bash(cp \"LINE_ALBUM_2025.11.05 PERSPECTIVE FINAL_260129_12.jpg\" \"exterior-3.jpg\")",
+      "Bash(cp \"LINE_ALBUM_2025.11.05 PERSPECTIVE FINAL_260129_9.jpg\" \"interior-1.jpg\")",
+      "Bash(cp \"LINE_ALBUM_2025.11.05 PERSPECTIVE FINAL_260129_10.jpg\" \"interior-2.jpg\")",
+      "Bash(cp \"LINE_ALBUM_2025.11.05 PERSPECTIVE FINAL_260129_7.jpg\" \"interior-3.jpg\")",
+      "Bash(cp \"LINE_ALBUM_2025.11.05 PERSPECTIVE FINAL_260129_2.jpg\" \"master-1.jpg\")",
+      "Bash(cp \"LINE_ALBUM_2025.11.05 PERSPECTIVE FINAL_260129_3.jpg\" \"master-2.jpg\")",
+      "Bash(cp \"LINE_ALBUM_2025.11.05 PERSPECTIVE FINAL_260129_37.jpg\" \"pool-1.jpg\")",
+      "Bash(cp \"LINE_ALBUM_2025.11.05 PERSPECTIVE FINAL_260129_38.jpg\" \"pool-2.jpg\")",
+      "Bash(cp \"LINE_ALBUM_2025.11.05 PERSPECTIVE FINAL_260129_27.jpg\" \"floorplan-ground.jpg\")",
+      "Bash(cp \"LINE_ALBUM_2025.11.05 PERSPECTIVE FINAL_260129_28.jpg\" \"floorplan-second.jpg\")",
+      "Bash(cp \"LINE_ALBUM_2025.11.05 PERSPECTIVE FINAL_260129_29.jpg\" \"floorplan-attic.jpg\")",
+      "Bash(npm run:*)",
+      "Bash(node -e \"require\\(''''xlsx''''\\)\")"
+    ]
+  }
+}
