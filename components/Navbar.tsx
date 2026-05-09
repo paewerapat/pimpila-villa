@@ -1,6 +1,7 @@
 'use client'
 import { useEffect, useState } from 'react'
 import { Menu, X, Phone } from 'lucide-react'
+import Image from 'next/image'
 import { useLang } from '@/lib/i18n'
 
 export default function Navbar() {
@@ -25,12 +26,18 @@ export default function Navbar() {
 
   return (
     <nav className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${scrolled ? 'nav-scrolled' : 'bg-gradient-to-b from-forest-dark/80 to-transparent'}`}>
-      <div className="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
+      <div className="max-w-7xl mx-auto px-6 h-24 flex items-center justify-between">
 
         {/* Logo */}
-        <a href="#" className="flex flex-col leading-none">
-          <span className="font-display text-copper text-xl font-light tracking-widest">PIMPILA</span>
-          <span className="font-body text-cream/70 text-[10px] tracking-[0.3em] uppercase">Grand Creek Villa</span>
+        <a href="#" className="flex items-center">
+          <Image
+            src="/images/logo/logo.jpg"
+            alt="PIMPILA Grand Creek Villa"
+            width={420}
+            height={144}
+            className="h-20 sm:h-24 w-auto"
+            priority
+          />
         </a>
 
         {/* Desktop links */}
@@ -61,7 +68,7 @@ export default function Navbar() {
             </button>
           </div>
 
-          <a href="tel:+66XXXXXXXXX"
+          <a href="tel:+66622233759"
              className="flex items-center gap-2 border border-copper/50 text-copper px-4 py-2 text-[11px] tracking-widest font-body hover:bg-copper hover:text-forest transition-all duration-300">
             <Phone size={12} />
             {t.nav.contact}
@@ -100,7 +107,7 @@ export default function Navbar() {
                 EN
               </button>
             </div>
-            <a href="tel:+66XXXXXXXXX"
+            <a href="tel:+66622233759"
                className="flex-1 flex items-center justify-center gap-2 border border-copper/50 text-copper px-6 py-3 text-[11px] tracking-widest font-body">
               <Phone size={12} />
               {t.nav.contact}

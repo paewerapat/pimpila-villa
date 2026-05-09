@@ -1,5 +1,6 @@
 'use client'
 // Footer.tsx
+import Image from 'next/image'
 import { useLang } from '@/lib/i18n'
 
 export default function Footer() {
@@ -26,9 +27,24 @@ export default function Footer() {
             <h4 className="font-body text-[11px] tracking-widest uppercase text-copper mb-5">{f.contact}</h4>
             <div className="space-y-3 font-body text-sm text-cream/65">
               <p>📍 Mae Nam Soi 1, Mae Nam,<br />Koh Samui, Surat Thani</p>
-              <p>📞 <a href="tel:+66XXXXXXXXX" className="hover:text-copper transition-colors duration-300">+66 XX-XXXX-XXXX</a></p>
-              <p>✉️ <a href="mailto:info@pimpilavilla.com" className="hover:text-copper transition-colors duration-300">info@pimpilavilla.com</a></p>
+              <p>📞 <a href="tel:+66622233759" className="hover:text-copper transition-colors duration-300">062-223-3759</a></p>
+              <p>✉️ <a href="mailto:pimpilavilla@gmail.com" className="hover:text-copper transition-colors duration-300">pimpilavilla@gmail.com</a></p>
               <p>🕐 {f.hours}</p>
+              <a
+                href="https://wa.me/66622233759"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 mt-1 hover:opacity-80 transition-opacity duration-300"
+              >
+                <Image
+                  src="/images/whatsapp.jpeg"
+                  alt="WhatsApp"
+                  width={24}
+                  height={24}
+                  className="w-6 h-6 object-contain rounded-sm"
+                />
+                <span className="text-cream/65 hover:text-copper transition-colors duration-300">WhatsApp</span>
+              </a>
             </div>
           </div>
 

@@ -4,6 +4,10 @@ import './globals.css'
 export const metadata: Metadata = {
   title: 'PIMPILA VILLA — Grand Creek Villa | Koh Samui',
   description: 'Four Private Villas. One Timeless Sanctuary. Exclusive Living, Wrapped in Nature. Mae Nam, Koh Samui. Starting from 18.9 Million Baht.',
+  icons: {
+    icon: '/images/logo/logo.jpg',
+    apple: '/images/logo/logo.jpg',
+  },
   openGraph: {
     title: 'PIMPILA VILLA — Grand Creek Villa',
     description: 'Modern Tropical Luxury Villas on Koh Samui',
