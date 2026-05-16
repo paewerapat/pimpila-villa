@@ -65,6 +65,12 @@ body {
   text-shadow: 0 2px 24px rgba(201, 169, 110, 0.25);
 }
 
+/* ─── Lining numerals (prevent old-style figure descenders) ── */
+.font-display,
+.price-badge {
+  font-variant-numeric: lining-nums;
+}
+
 /* ─── Gallery hover zoom ───────────────────────────────────── */
 .gallery-item {
   overflow: hidden;

@@ -5,9 +5,9 @@ import Image from 'next/image'
 import { useLang } from '@/lib/i18n'
 
 const floorImages = [
-  '/images/floorplan-ground.jpg',
-  '/images/floorplan-second.jpg',
-  '/images/floorplan-attic.jpg',
+  '/images/floorplan/ground.jpg',
+  '/images/floorplan/2nd.jpg',
+  '/images/floorplan/attic.jpg',
 ]
 
 export default function FloorPlanSection() {
