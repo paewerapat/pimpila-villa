@@ -5,8 +5,8 @@ import { X, ChevronLeft, ChevronRight } from 'lucide-react'
 import { useLang } from '@/lib/i18n'
 
 const galleries = [
-  { labelKey: 'Exterior',      images: ['exterior-1.jpg', 'exterior-2.jpg', 'exterior-3.jpg'] },
-  { labelKey: 'Interior',      images: ['interior-1.jpg', 'interior-2.jpg', 'interior-3.jpg'] },
+  { labelKey: 'Exterior',      images: ['exterior-1.jpg', 'exterior-2.jpg', 'exterior-3.jpg', '/gallery/exterior/cta-banner-1.jpg', '/gallery/exterior/cta-banner-2.jpg'] },
+  { labelKey: 'Interior',      images: ['interior-1.jpg', 'interior-2.jpg', 'interior-3.jpg', '/gallery/interior/cta-banner-1.jpg', '/gallery/interior/cta-banner-2.jpg'] },
   { labelKey: 'Master Suite',  images: ['master-1.jpg',   'master-2.jpg']                     },
   { labelKey: 'Pool & Garden', images: ['pool-1.jpg',     'pool-2.jpg']                       },
 ]
@@ -66,14 +66,14 @@ export default function GallerySection() {
             {galleries.map((gal, gi) => (
               <div key={gi} className="reveal">
                 <h3 className="font-display text-xl text-copper mb-6 tracking-wide">{gal.labelKey}</h3>
-                <div className={`grid gap-3 ${gal.images.length === 3 ? 'grid-cols-3' : 'grid-cols-2'}`}>
+                <div className={`grid gap-3 ${gal.images.length === 5 ? 'grid-cols-3' : 'grid-cols-2'}`}>
                   {gal.images.map((img, ii) => (
                     <div key={ii}
-                         className={`gallery-item relative cursor-pointer group ${ii === 0 && gal.images.length === 3 ? 'row-span-2 col-span-1' : ''}`}
+                         className={`gallery-item relative cursor-pointer group ${ii === 0 && gal.images.length === 5 ? 'row-span-2 col-span-1' : ''}`}
                          onClick={() => setLightbox(getIndex(gi, ii))}>
                       <div
                         className={`img-placeholder relative w-full bg-gradient-to-br ${palettes[gi]} flex items-center justify-center text-cream/35 font-display italic text-sm overflow-hidden`}
-                        style={{ aspectRatio: ii === 0 && gal.images.length === 3 ? '4/5' : '16/10' }}
+                        style={{ aspectRatio: ii === 0 && gal.images.length === 5 ? '4/5' : '16/10' }}
                       >
                         <span className="relative z-10">{img.replace('.jpg', '').replace('-', ' ')}</span>
                         <Image

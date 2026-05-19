@@ -50,7 +50,6 @@ function PageContent() {
           <h2 className="font-display text-4xl lg:text-5xl text-forest font-light mb-4">
             {cta.heading}
           </h2>
-          <PropertyGallerySection />
           <p className="font-body text-sm text-forest/80 mt-10 mb-8">{cta.sub}</p>
           <a
             href="#register"
